@@ -1,5 +1,5 @@
 import { useNavigate } from 'react-router-dom'
-import './Index.css'
+import './index.css'
 
 const MODULES = [
   {
